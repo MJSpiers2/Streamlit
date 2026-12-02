@@ -1,0 +1,1 @@
+docker run -d -p 8503:8503 -v "%cd%\.streamlit:C:\secrets:ro" cognos
