@@ -1,9 +1,0 @@
-[server]
-port = 8504
-headless = true
-enableCORS = false
-enableXsrfProtection = false
-
-[secrets]
-# Local runs use .streamlit/secrets.toml; the Docker container reads it from the C:\secrets mount.
-files = [".streamlit/secrets.toml", "C:/secrets/secrets.toml"]
