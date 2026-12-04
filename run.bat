@@ -1,0 +1,1 @@
+docker run -p 8504:8504 -v "%cd%\.streamlit:C:\secrets:ro" closure_alert

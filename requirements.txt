@@ -1,0 +1,11 @@
+streamlit
+streamlit-code-editor
+python-dotenv
+snowflake-connector-python
+snowflake-snowpark-python
+msal
+pgeocode
+polars
+pyarrow
+usaddress
+rapidfuzz

@@ -1,0 +1,1 @@
+docker build -t closure_alert .
